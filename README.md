@@ -40,7 +40,7 @@ The main objectives of this project are to:
 
 **Live Project / Deployment:**
 
-[View Touch of Purity on Vercel](https://vercel.com/ni-machios-projects/purity-gt-website-kuht)
+[View Touch of Purity on Vercel](purity-gt-website-kuht-eul81eezz-ni-machios-projects.vercel.app)
 
 **Project Name:** Purity GT Website  
 **Brand Name:** Touch of Purity  
