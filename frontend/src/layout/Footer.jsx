@@ -54,7 +54,7 @@ const Footer = () => {
                     {/* Right side */}
                     <div className='flex flex-col gap-2 md:col-span-2 lg:col-span-1'>
                         <p className='text-white uppercase font-medium tracking-wider text-xs'>Contacts</p>
-                        <p className='hover:text-white transition-colors'>+254 769 859115</p>
+                        <p className='hover:text-white transition-colors'>+254 769 859 115</p>
                         <p>Kakamega, Kenya</p>
                     </div>
 
