@@ -107,13 +107,13 @@ To run the project locally, follow these steps.
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone [https://github.com/PromiseMachio/purity_GT_website.git]
 ```
 
 ### 2. Navigate to the Project Directory
 
 ```bash
-cd purity-gt-website
+cd purity_GT_website
 ```
 
 ### 3. Install Dependencies
